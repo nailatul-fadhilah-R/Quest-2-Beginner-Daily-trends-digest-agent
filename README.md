@@ -1,0 +1,1 @@
+# Quest-2-Beginner-Daily-trends-digest-agent
