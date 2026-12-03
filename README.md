@@ -17,5 +17,3 @@ Python 3.9+, no external dependencies.
 
 Output is printed and saved to `digests/digest-YYYY-MM-DD.md`.
 
-## Daily schedule (cron, 08:00)
-    0 8 * * * cd /path/to/digest_agent && ANTHROPIC_API_KEY=your_key python3 digest_agent.py --brand "Your Brand"
