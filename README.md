@@ -1,4 +1,4 @@
-# Daily Tech Trends Digest Agent
+# NEXLEVR - Daily Tech Trends Digest Agent
 
 Reads 5 tech RSS feeds and writes a daily 5-bullet digest with source links and post ideas for a brand.
 
@@ -17,3 +17,4 @@ Python 3.9+, no external dependencies.
 
 Output is printed and saved to `digests/digest-YYYY-MM-DD.md`.
 
+@nexlevr
